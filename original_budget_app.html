@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grow & Flow Budget App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex justify-center p-4">
+  <div class="w-full max-w-md">
+    <!-- Header -->
+    <header class="flex justify-between items-center mb-6">
+      <h1 class="text-2xl font-bold">Budget App</h1>
+      <button class="h-10 w-10 rounded-full bg-black text-white grid place-items-center">🔔</button>
+    </header>
+
+    <!-- Income vs Expenses -->
+    <section class="bg-[#24252a] text-white rounded-2xl p-5 mb-6">
+      <h2 class="text-cyan-400 text-lg font-semibold mb-3">Income vs Expenses</h2>
+      <div class="flex justify-between mb-2">
+        <span>Income: $4200</span>
+        <span>Expenses: $3900</span>
+      </div>
+      <div class="h-3 bg-gray-600 rounded-full overflow-hidden">
+        <div class="h-full w-4/5 bg-cyan-500"></div>
+      </div>
+    </section>
+
+    <!-- Reminders -->
+    <section class="bg-white rounded-2xl p-5 mb-6 shadow">
+      <div class="flex justify-between items-center mb-3">
+        <h2 class="text-cyan-600 font-semibold">Reminders</h2>
+        <button class="text-cyan-500">+ Add</button>
+      </div>
+      <ul class="space-y-2 text-sm">
+        <li class="bg-gray-100 p-2 rounded">Doctor appointment 3pm</li>
+        <li class="bg-gray-100 p-2 rounded">Call supplier</li>
+      </ul>
+    </section>
+
+    <!-- Expenses -->
+    <section class="bg-white rounded-2xl p-5 mb-6 shadow">
+      <div class="flex justify-between items-center mb-3">
+        <h2 class="text-cyan-600 font-semibold">Expenses</h2>
+        <button class="text-cyan-500">+ Add</button>
+      </div>
+      <div class="flex justify-between items-center bg-gray-50 p-3 rounded">
+        <span>Rent (Due Oct 1)</span>
+        <span class="font-semibold">$1200</span>
+      </div>
+    </section>
+
+    <!-- Subscriptions -->
+    <section class="bg-[#24252a] text-white rounded-2xl p-5 mb-20 shadow">
+      <div class="flex justify-between items-center mb-3">
+        <h2 class="text-cyan-400 font-semibold">Subscriptions</h2>
+        <button class="text-cyan-300">+ Add</button>
+      </div>
+      <div class="space-y-2 text-sm">
+        <div class="flex justify-between items-center bg-gray-800 p-3 rounded">
+          <span>Netflix • $15.49</span>
+          <button class="bg-white text-black rounded px-3 py-1">ON</button>
+        </div>
+        <div class="flex justify-between items-center bg-gray-800 p-3 rounded opacity-70">
+          <span>Apple Music • $10.99</span>
+          <button class="bg-white text-black rounded px-3 py-1">OFF</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Tab Bar -->
+    <nav class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-md bg-[#24252a] text-gray-200 rounded-2xl flex justify-around items-center p-2">
+      <button class="flex flex-col items-center text-cyan-400 text-sm">🏠<span>Home</span></button>
+      <button class="flex flex-col items-center text-sm">🎯<span>Goals</span></button>
+      <button class="flex flex-col items-center text-sm">📷<span>Camera</span></button>
+      <button class="flex flex-col items-center text-sm">📊<span>Reports</span></button>
+      <button class="flex flex-col items-center text-sm">👤<span>Profile</span></button>
+    </nav>
+  </div>
+</body>
+</html>
